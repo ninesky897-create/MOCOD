@@ -1,0 +1,9 @@
+[package]
+name = "mocod-host"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+mocod-protocol = { path = "../../crates/protocol" }
+serde_json.workspace = true

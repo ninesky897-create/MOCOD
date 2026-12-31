@@ -7,8 +7,7 @@ fn handle_line(line: &str) -> Result<String, String> {
         return Err("message_too_large".into());
     }
 
-    let request: Request =
-        serde_json::from_str(line).map_err(|_| "invalid_json".to_string())?;
+    let request: Request = serde_json::from_str(line).map_err(|_| "invalid_json".to_string())?;
 
     if request.version != PROTOCOL_VERSION {
         return Err("unsupported_protocol_version".into());
